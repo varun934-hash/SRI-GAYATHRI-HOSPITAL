@@ -1,0 +1,58 @@
+/* [project]/app/about/about.css [app-client] (css) */
+.about-container {
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px;
+  font-family: Comic Sans MS, cursive, sans-serif;
+}
+
+.about-main-heading {
+  color: #000;
+  margin-bottom: 10px;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.about-sub-heading {
+  color: #e91e63;
+  margin-bottom: 30px;
+  font-family: Comic Sans MS, cursive, sans-serif;
+  font-size: 28px;
+}
+
+.about-image-wrapper {
+  margin-bottom: 40px;
+}
+
+.about-image {
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.about-text-wrapper {
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+  display: flex;
+}
+
+.about-text-wrapper p {
+  text-align: justify;
+  flex: 1;
+  font-size: 18px;
+}
+
+.facilities-wrapper {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.facility-heading {
+  color: #e91e63;
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/*# sourceMappingURL=app_about_about_3c7304e8.css.map*/

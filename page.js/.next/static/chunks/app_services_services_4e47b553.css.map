@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/varun/Documents/jananii-hospital-demo/app/services/services.css"],"sourcesContent":[".services-container {\r\n  font-family: \"Comic Sans MS\", cursive, sans-serif;\r\n  padding: 40px;\r\n  max-width: 1200px;\r\n  margin: 0 auto;\r\n  text-align: center;\r\n}\r\n\r\n.services-main-heading {\r\n  font-size: 48px;\r\n  font-weight: bold;\r\n  color: black;\r\n  margin-bottom: 10px;\r\n}\r\n\r\n.services-sub-heading {\r\n  font-size: 26px;\r\n  color: #e91e63; /* pink */\r\n  margin-bottom: 40px;\r\n}\r\n\r\n.services-list {\r\n  display: grid;\r\n  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));\r\n  gap: 20px;\r\n}\r\n\r\n.service-card {\r\n  background: #fff3f8;\r\n  padding: 20px;\r\n  border-radius: 15px;\r\n  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);\r\n  text-align: left;\r\n}\r\n\r\n.service-title {\r\n  color: #e91e63;\r\n  font-size: 20px;\r\n  font-weight: bold;\r\n  margin-bottom: 10px;\r\n}\r\n\r\n.service-card p {\r\n  font-size: 16px;\r\n  text-align: justify;\r\n}"],"names":[],"mappings":"AAAA;;;;;;;;AAQA;;;;;;;AAOA;;;;;;AAMA;;;;;;AAMA;;;;;;;;AAQA;;;;;;;AAOA","debugId":null}}]
+}

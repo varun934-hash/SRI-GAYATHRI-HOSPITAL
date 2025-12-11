@@ -1,0 +1,63 @@
+.doctors-container {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.doctors-main-heading {
+  font-size: 48px;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 10px;
+}
+
+.doctors-sub-heading {
+  font-size: 26px;
+  color: #e91e63;
+  margin-bottom: 40px;
+}
+
+.doctors-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.doctor-card {
+  background: #fff3f8;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.doctor-photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: #ffe6ef; /* light pink placeholder */
+  margin: 0 auto 15px auto;
+  background-size: cover;
+  background-position: center;
+}
+
+.doctor-name {
+  color: #e91e63;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.doctor-speciality {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.doctor-note {
+  font-size: 15px;
+  text-align: justify;
+}

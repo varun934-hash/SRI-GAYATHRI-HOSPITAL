@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/varun/Documents/jananii-hospital-demo/app/about/page.js"],"sourcesContent":["export default function AboutPage() {\r\n  return (\r\n    <main style={{ padding: \"20px\" }}>\r\n      <h1>About Sri Gayathri Hospital</h1>\r\n      <p>\r\n        We are committed to providing high-quality healthcare with experienced doctors and advanced facilities.\r\n      </p>\r\n    </main>\r\n  );\r\n}"],"names":[],"mappings":";;;;;AAAe,SAAS;IACtB,qBACE,8OAAC;QAAK,OAAO;YAAE,SAAS;QAAO;;0BAC7B,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;0BAAE;;;;;;;;;;;;AAKT","debugId":null}}]
+}

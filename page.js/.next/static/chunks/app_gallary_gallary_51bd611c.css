@@ -1,0 +1,41 @@
+/* [project]/app/gallary/gallary.css [app-client] (css) */
+.gallery-container {
+  text-align: center;
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px;
+}
+
+.gallery-title {
+  color: #2c3e50;
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.gallery-subtitle {
+  color: #555;
+  margin-bottom: 30px;
+  font-size: 1.2rem;
+}
+
+.gallery-grid {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  display: grid;
+}
+
+.gallery-grid img {
+  object-fit: cover;
+  border-radius: 12px;
+  width: 100%;
+  height: 220px;
+  transition: transform .3s ease-in-out;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+/*# sourceMappingURL=app_gallary_gallary_51bd611c.css.map*/

@@ -1,0 +1,115 @@
+/* [project]/app/gallary/gallary.css [app-client] (css) */
+.gallary-page {
+  font-family: Comic Sans MS, cursive, sans-serif;
+}
+
+.gallary-hero {
+  text-align: center;
+  padding: 28px 16px 8px;
+}
+
+.gallary-hero h1 {
+  color: #d63384;
+  margin: 0 0 6px;
+  font-size: 2rem;
+}
+
+.gallary-hero p {
+  color: #374151;
+  margin: 0 0 16px;
+}
+
+.gallary-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 8px 16px 28px;
+}
+
+.gallary-carousel {
+  margin: 8px 0 22px;
+}
+
+.slide {
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .08);
+}
+
+.slide-img {
+  object-fit: cover;
+  width: 100%;
+  height: 420px;
+  display: block;
+}
+
+.slide-caption {
+  color: #fff;
+  background: rgba(0, 0, 0, .55);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-weight: 700;
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+}
+
+.swiper-button-next, .swiper-button-prev {
+  color: #d63384;
+}
+
+.swiper-pagination-bullet {
+  opacity: .9;
+  background: #d63384;
+}
+
+.gallary-grid {
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+  display: grid;
+}
+
+.gallary-card {
+  background: #fff;
+  border-radius: 12px;
+  margin: 0;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .08);
+}
+
+.gallary-card img {
+  object-fit: cover;
+  width: 100%;
+  height: 220px;
+  display: block;
+}
+
+.gallary-card figcaption {
+  text-align: center;
+  color: #111827;
+  padding: 10px;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .slide-img {
+    height: 320px;
+  }
+
+  .gallary-grid {
+    grid-template-columns: repeat(2, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .slide-img {
+    height: 240px;
+  }
+
+  .gallary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*# sourceMappingURL=app_gallary_gallary_css_e59ae46c._.single.css.map*/

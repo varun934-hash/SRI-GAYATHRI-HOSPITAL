@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/varun/Documents/jananii-hospital-demo/app/gallary/page.tsx"],"sourcesContent":["// app/gallary/page.tsx\r\nimport type { Metadata } from \"next\";\r\nimport \"./gallary.css\";\r\nimport GalleryClient from \"./GalleryClient\";\r\n\r\nexport const metadata: Metadata = {\r\n  title: \"Gallary | Sri Gayathri Hospital\",\r\n  description:\r\n    \"Photos of our hospital facilities: OP rooms, Operation Theatre, Labour Room, Rooms/Wards, Laboratory and more.\",\r\n};\r\n\r\nexport default function GallaryPage() {\r\n  return (\r\n    <main className=\"gallary-page\">\r\n      <header className=\"gallary-hero\">\r\n        <h1>Hospital Gallary</h1>\r\n        <p>OP rooms, Operation Theatre, Labour Room, Rooms/Wards, Laboratory & more</p>\r\n      </header>\r\n\r\n      <section className=\"gallary-carousel-section\">\r\n        <GalleryClient />\r\n      </section>\r\n    </main>\r\n  );\r\n}"],"names":[],"mappings":"AAAA,uBAAuB;;;;;;;;;;;;;;AAKhB,MAAM,WAAqB;IAChC,OAAO;IACP,aACE;AACJ;AAEe,SAAS;IACtB,qBACE,8OAAC;QAAK,WAAU;;0BACd,8OAAC;gBAAO,WAAU;;kCAChB,8OAAC;kCAAG;;;;;;kCACJ,8OAAC;kCAAE;;;;;;;;;;;;0BAGL,8OAAC;gBAAQ,WAAU;0BACjB,cAAA,8OAAC;;;;;;;;;;;;;;;;AAIT","debugId":null}}]
+}

@@ -1,0 +1,157 @@
+/* app/globals.css */
+/* --- IMPORTS MUST BE FIRST --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+@import "swiper/css";
+@import "swiper/css/pagination";
+@import "swiper/css/navigation";
+/* --- END IMPORTS --- */
+
+/* your actual CSS rules start below this line */
+:root{
+  --primary:#d6336c;    /* Bright pink for headings & header */
+  --accent:#0ea5e9;     /* Vibrant blue for CTAs */
+  --muted:#555;         /* Darker muted text for better visibility */
+  --bg:#fff4f7;         /* Very light pink background */
+  --card:#ffffff;       /* Pure white for cards */
+}
+
+*{box-sizing:border-box}
+html,body,#__next{height:100%}
+body{
+  margin:0;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:#111;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* sticky header container spacing */
+.header {
+  background: var(--primary);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* container widths */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* hero */
+.hero {
+  height: 68vh;
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+
+/* overlay */
+.hero::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255,105,180,0.5), rgba(14,165,233,0.5));
+  z-index: 0;
+}
+
+/* hero content */
+.hero-content{ position: relative; z-index: 1; max-width:900px; padding: 0 16px; }
+.h-title{ font-size: clamp(28px, 4vw, 48px); margin:0 0 12px; font-weight:700; color: #fff; }
+.h-sub{ font-size: clamp(15px, 1.6vw, 20px); margin:0 0 22px; color: #fefefe; }
+
+/* CTA */
+.cta {
+  display:inline-block;
+  background: linear-gradient(90deg,var(--accent), #0284c7);
+  color:#fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration:none;
+  font-weight:600;
+  box-shadow: 0 6px 18px rgba(14,165,233,0.25);
+}
+
+/* sections */
+.section { padding: 48px 0; }
+.section .section-title { font-size: 22px; color: var(--primary); margin-bottom: 16px; font-weight:700; }
+.card { background:var(--card); border-radius:10px; padding:18px; box-shadow: 0 6px 18px rgba(12,20,40,0.06); }
+
+/* services grid */
+.services-grid { display:grid; grid-template-columns: repeat(3,1fr); gap:18px; }
+@media (max-width:900px){ .services-grid{ grid-template-columns: repeat(2,1fr); } }
+@media (max-width:560px){ .services-grid{ grid-template-columns: 1fr; } }
+
+/* doctors grid */
+.doctors-grid { display:grid; grid-template-columns: repeat(3,1fr); gap:18px; }
+@media (max-width:900px){ .doctors-grid{ grid-template-columns: repeat(2,1fr); } }
+@media (max-width:560px){ .doctors-grid{ grid-template-columns: 1fr; } }
+
+/* footer */
+.footer { background: var(--primary); color:#fff; padding:28px 0; margin-top:30px; }
+.footer a{ color:#ffe4ec; text-decoration:none }
+
+/* small helpers */
+.lead{ color:var(--muted); font-size:15px }
+.center{ text-align:center }
+.about-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  background-color: #fff;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  color: #333;
+}
+
+.main-heading {
+  text-align: center;
+  font-size: 48px;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 10px;
+}
+
+.sub-heading {
+  text-align: center;
+  font-size: 28px;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  color: #d63384;
+  margin-bottom: 30px;
+}
+
+.about-paragraphs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.about-paragraphs p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.section-heading {
+  color: #d63384;
+  font-size: 22px;
+  margin-top: 30px;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .about-paragraphs {
+    grid-template-columns: 1fr;
+  }
+}
