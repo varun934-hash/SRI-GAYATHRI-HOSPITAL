@@ -1,44 +1,47 @@
 .about-container {
   font-family: "Comic Sans MS", cursive, sans-serif;
-  padding: 40px;
+  padding: 20px; /* reduced padding for mobile */
   max-width: 1200px;
   margin: 0 auto;
   text-align: center;
 }
 
 .about-main-heading {
-  font-size: 48px;
+  font-size: 32px; /* smaller on mobile */
   font-weight: bold;
   color: black;
   margin-bottom: 10px;
 }
 
 .about-sub-heading {
-  font-size: 28px;
+  font-size: 20px; /* smaller on mobile */
   color: #e91e63; /* pink */
-  margin-bottom: 30px;
+  margin-bottom: 20px;
   font-family: "Comic Sans MS", cursive, sans-serif;
 }
 
 .about-image-wrapper {
-  margin-bottom: 40px;
+  margin-bottom: 20px;
+  text-align: center;
 }
 
 .about-image {
   border-radius: 15px;
   object-fit: cover;
+  width: 100%; /* full width for mobile */
+  height: auto;
 }
 
 .about-text-wrapper {
   display: flex;
-  gap: 30px;
+  flex-direction: column; /* stack paragraphs on mobile */
+  gap: 20px;
   justify-content: center;
-  margin-bottom: 40px;
+  margin-bottom: 20px;
 }
 
 .about-text-wrapper p {
-  flex: 1;
-  font-size: 18px;
+  font-size: 16px; /* slightly smaller for mobile */
   text-align: justify;
 }
 
@@ -48,8 +51,50 @@
 }
 
 .facility-heading {
-  font-size: 22px;
+  font-size: 18px; /* smaller for mobile */
   color: #e91e63;
   margin-top: 20px;
   font-weight: bold;
+}
+
+/* Medium devices (tablets) */
+@media (min-width: 640px) {
+  .about-container {
+    padding: 30px;
+  }
+
+  .about-main-heading {
+    font-size: 40px;
+  }
+
+  .about-sub-heading {
+    font-size: 24px;
+  }
+
+  .about-text-wrapper {
+    flex-direction: row; /* side by side on tablets */
+  }
+
+  .about-text-wrapper p {
+    font-size: 18px;
+  }
+}
+
+/* Large devices (desktops) */
+@media (min-width: 1024px) {
+  .about-container {
+    padding: 40px;
+  }
+
+  .about-main-heading {
+    font-size: 48px;
+  }
+
+  .about-sub-heading {
+    font-size: 28px;
+  }
+
+  .about-text-wrapper p {
+    font-size: 18px;
+  }
 }
