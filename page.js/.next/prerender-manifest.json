@@ -1,4 +1,39 @@
-{
+$projectRoot = "C:\Users\varun\Documents\jananii-hospital-demo"
+$public = Join-Path $projectRoot "public"
+
+$files = @(
+  "logo.png",
+  "hero-baby.jpg",
+  "doctors\baby-mother.jpg",
+  "doctors\uma-maheswar-rao.jpg",
+  "doctors\nagasree.jpg",
+  "doctors\venkata-lakshmi.jpg",
+  "doctors\teja-vadlamani.jpg",
+  "doctors\sree-vidya.jpg",
+  "images\hospital1.jpg",
+  "images\lab.jpg",
+  "images\operation-theatre.jpg",
+  "images\hospital2.jpg",
+  "images\hospital3.jpg",
+  "images\labour-room.jpg"
+)
+
+# 1x1 transparent PNG (base64). Binary will be written to every file name requested.
+$base64 = "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGNgYAAAAAMAASsJTYQAAAAASUVORK5CYII="
+$bytes = [Convert]::FromBase64String($base64)
+
+# create public and subfolders, write placeholders
+New-Item -ItemType Directory -Path $public -Force | Out-Null
+
+foreach ($f in $files) {
+  $fullPath = Join-Path $public $f
+  $dir = Split-Path $fullPath
+  if (-not (Test-Path $dir)) {
+    New-Item -ItemType Directory -Path $dir -Force | Out-Null
+  }
+  [IO.File]::WriteAllBytes($fullPath, $bytes)
+  Write-Output "Created placeholder: $fullPath"
+}{
   "version": 4,
   "routes": {},
   "dynamicRoutes": {},
